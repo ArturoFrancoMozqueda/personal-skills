@@ -20,7 +20,12 @@ En HDR, verificar metadata de origen y de la copia; no deducirla de MOV, HEVC o 
 
 ## Aplicar y conservar tiempos
 
-Aplicar el plan del episodio conservando cortes, textos, fondos/iconos y audio en elementos editables cuando sea posible. Una entrada `component_id` es una referencia a nuestro diseño, no una operación MCP inventada. Traducir sus capas y comportamiento sólo a capacidades comprobadas. Cuando falte una función, registrar el hueco exacto para Arturo y ofrecer una versión posible; no rediseñar la marca en silencio ni bloquear la definición editorial.
+Aplicar el plan del episodio conservando cortes, textos, fondos/iconos y audio en elementos editables cuando sea posible. Usar `component_id` para localizar el diseño propio y traducir sus capas sólo a operaciones expuestas por el editor. Para una escena representativa:
+
+1. Leer el proyecto y comprobar una fuente vinculada. Aplicar dos recortes con sus tiempos de origen y revisar su acción, dirección y audio antes de añadir efectos.
+2. Si el editor expone audio independiente, ajustar un empalme J/L y comprobar sincronía. Con sólo audio vinculado, probar un corte y los ajustes de volumen disponibles.
+3. Probar un título y un subtítulo con texto editable si se puede conservar fuente, posición y tiempo. Para un icono, comprobar la importación y alfa de un PNG de marca. Si sólo funciona el estático, usarlo en el punto de lectura y registrar qué animación quedó pendiente. Una máscara de revelado, desenfoque animado o WebM/APNG transparente requieren una prueba específica.
+4. Releer tiempos e IDs después de aplicar el tramo. Revisar imagen, escuchar y exportar una muestra sólo si el encargo lo permite. Si falta acceso o una operación, dejar ID de selección, tiempos, recurso y adaptación propuesta para que Arturo o Liz puedan retomarla.
 
 Tras explorar el material y elegir la historia, preparar las copias de calidad sólo para los fragmentos necesarios cuando sea útil, con márgenes para ajustes si corresponden. Registrar corte original, intervalo original convertido, corte dentro de la copia, ID del editor, inicio de timeline y velocidad. Si la copia empieza en cero, no reutilizar como `in` el tiempo absoluto del original. Para palabras reconocidas en origen, situarlas según el recorte y la velocidad, conservando el contexto y cualquier desfase medido de audio. Verificar los límites de cada corte.
 
@@ -28,7 +33,7 @@ Comprobar fuente real, tamaños, fondos, transparencia, separación de audio, cu
 
 ## Llevar un enlace de escena a Clipo
 
-Comprobar qué transiciones expone la sesión y cómo se aplican. En el código local de Clipo revisado el 14 de diciembre de 2026 (`6fba47c`, `src/visuals.ts`, `src/components/VisualPanels.tsx` y `src/engine.ts`), la unión pertenece al clip saliente. Para los [enlaces propuestos](visual.md#transiciones-entre-tomas), buscar Fundido, Empujar con dirección, Barrido o Zoom según el plano. Confirmar controles reales del MCP antes de enviar parámetros.
+Comprobar qué transiciones expone la sesión y cómo se aplican. En el código local de Clipo (`6fba47c`, `src/visuals.ts`, `src/components/VisualPanels.tsx` y `src/engine.ts`), la unión pertenece al clip saliente. Para los [enlaces propuestos](visual.md#transiciones-entre-tomas), buscar Fundido, Empujar con dirección, Barrido o Zoom según el plano. El código orienta la prueba. Confirmar controles reales del MCP y el comportamiento de la revisión abierta antes de aplicar parámetros.
 
 En esa versión, el cruce se centra en el corte y puede sostener un fotograma si falta metraje. En un fundido de 0.4 s a velocidad normal, revisar 0.2 s extra después de la salida y antes de la entrada en las fuentes. Al variar la velocidad, ajustar el margen de origen de cada toma. Comprobar que el margen no recupere un gesto descartado. Si falta, mover el corte dentro de la acción, acortar la transición o usar el enlace alternativo. Escuchar el cambio de ambiente por separado porque el cruce de imagen puede reproducir el segundo clip silenciado.
 
@@ -38,7 +43,7 @@ La decodificación sin errores, duración, hash y capturas aisladas no prueban q
 
 Si hay congelamiento reportado, ubicar su tiempo en el MP4 y mapearlo a original, copia de trabajo y timeline. Comparar el mismo intervalo con márgenes a ambos lados. Comprobar la imagen base en una zona con movimiento: un overlay animado puede ocultar una toma trabada. Distinguir una pausa real de cámara, repetición de fotogramas, bucle y retraso del reproductor. Un detector de baja variación sólo produce candidatos; ni una alerta demuestra fallo ni la ausencia de alertas lo descarta.
 
-Cuando las herramientas autorizadas lo permitan, `scripts/revisar-fluidez.py` auxilia la inspección local con FFmpeg/ffprobe existentes, sin instalar dependencias. Guarda metadata, decodificación de video y candidatos con parámetros explícitos; no certifica continuidad ni revisa audio. Usar una región de imagen si hay gráficos y contrastar visualmente los resultados. No imponer sus umbrales a todas las escenas ni convertir análisis externo en una supuesta ejecución MCP.
+Cuando las herramientas autorizadas lo permitan y exista el script en el proyecto AL DESTINO, ejecutar desde la raíz de ese proyecto `python3 scripts/revisar-fluidez.py --input "EXPORT.mp4" --output "informe.local.json"`. Usa FFmpeg y ffprobe existentes. Guarda metadata, decodificación de video y candidatos de baja variación. Usar una región de imagen si hay gráficos y contrastar los resultados con reproducción y escucha aparte. Registrar el análisis como inspección local. Si falta el script o una dependencia, revisar manualmente el tramo con el reproductor disponible.
 
 Corregir la etapa donde se reproduzca el problema y exportar una muestra corta del tramo antes de repetir el render completo. Si falta el original o no se reproduce el fallo, dejar causa y resolución pendientes con evidencia, sin declarar reparado el video. No repetir renders completos sin evidencia nueva ni desarrollar el editor por defecto. Un fallo temporal comunicado reabre esa comprobación aunque el recibo previo indique decodificación correcta.
 

@@ -26,6 +26,8 @@ Probar primero un corte directo con sonido propio continuo o un puente J/L cuand
 
 Escuchar voz y ambiente antes de elegir música. Identificar saturación, ruido, viento y cambios entre cámaras. Mantener tono y pausas naturales; no prometer restauración de material irrecuperable. Conservar ambiente propio donde ayude a estar en el lugar, y no colocar sonidos de acciones que no ocurrieron.
 
+Pasar primero por la voz sola. Comparar tomas contiguas de Arturo y Liz, cámara y locución a un volumen fijo de escucha. Nivelar primero los clips y probar reducción de ruido sólo en la parte afectada, comparando A/B respiraciones y consonantes. Usar otra toma o micro sincronizado si la frase original está tapada y existe respaldo. Reintroducir ambiente y luego música o efectos, pasar por habla suave y risa, y dejar margen de pico sin saturación en la mezcla. Probar con auriculares y a volumen de teléfono si están disponibles. Si el viento tapa una palabra y el respaldo no la recupera, anotar el tramo y conservar el sentido con un corte o una locución acordada.
+
 Música opcional, con archivo y licencia registrados. Elegirla por función de la escena; bajar o retirar bajo conversación. Juzgar ducking y fades por escucha, sin tomar un porcentaje de volumen como nivel comparable entre archivos. Evitar un SFX en cada entrada gráfica; un acento puntual sólo cuando mejora el énfasis. Medir loudness/picos cuando haya herramientas; anotar qué se midió, sin inventar valores. Las metas de entrega se eligen al definir el formato, no se deducen del preset del editor.
 
 Elegir o generar música después de estabilizar el montaje de la historia. Dimensionarla por los tramos donde cumple una función; no generar una pista larga sólo por la duración máxima que se mencionó al empezar. Reutilizar material válido cuando encaje.
@@ -43,13 +45,17 @@ Consultar la licencia vigente al seleccionar un recurso. Registrar en `audio` de
 
 Insertar sólo lo seleccionado en una pista editable y comprobar sincronía y nivel por escucha y en la exportación; si falta acceso auditivo, declarar esa revisión pendiente. Un clic o whoosh puede reforzar un gráfico; no sustituir el ambiente propio ni fabricar una experiencia con stock. Estas fuentes se eligieron para SFX: sus condiciones no autorizan automáticamente música u otros tipos de recurso. Licencias consultadas el 16 de noviembre de 2026; no equivalen a una garantía de ausencia de reclamaciones automáticas.
 
-Subtítulos: corregir nombres, ñ, signos, hablante y sincronía. Hasta dos líneas como punto de partida; segmentar por unidades de sentido. No aplicar karaoke a todas las conversaciones por defecto. No resumir una cita como si fuera transcripción literal. Comprobar que ninguna palabra o rótulo queda fuera del video tras mover cortes.
+## Subtítulos
+
+Crear o ajustar los subtítulos sobre el corte ya estabilizado. Escuchar principio y fin de cada bloque afectado por un corte o cambio de velocidad. Corregir nombres, signos, hablantes y negaciones. Usar una o dos líneas por unidad de sentido, cortar por pausa o sintaxis y comprobar que se pueden leer sobre fondos cambiantes sin tapar información. Mantener la pista editable cuando el editor lo permita. Si la entrega pide subtítulos integrados o un SRT aparte, revisar esa versión tras exportar. Al recortar o reencuadrar, comprobar solapamientos, palabras cortadas y zonas de lectura otra vez.
 
 Desconfiar de repeticiones anómalas o interjecciones producidas en ruido, música o bocados. No convertirlas automáticamente en diálogo ni concluir que un tramo sin palabras reconocidas está en silencio. Revisar otra ventana/contexto con las herramientas disponibles. Si no se resuelve, conservar el audio y anotar la duda con archivo y tiempos de origen/timeline; no inventar la frase ni declarar escucha real a partir del ASR.
 
 ## Color y encuadre
 
 Conservar color real del lugar y pieles fieles. Igualar exposición/balance entre cámaras con una referencia de escena; no aplicar beige uniforme. Verificar HDR/SDR y transformaciones disponibles antes de elegir un look; no afirmar que se preservó HDR por conservar la extensión MOV. Corregir encuadre sin perder un gesto o taparlo con datos. No intensificar color de comida/habitación de modo que cambie lo mostrado.
+
+Elegir un plano estable por escena. Corregir exposición y balance antes de contraste y saturación, y comparar con el plano anterior y el siguiente sobre piel, una superficie neutra y luces con textura. Si se mezclan SDR y HDR, probar juntos un exterior brillante y un interior o piel en sombra en el flujo de salida previsto. Utilizar scopes cuando el editor los exponga. Registrar la inspección visual como método cuando sea el único disponible. Conservar el cambio real de luz entre espacios. Ante luces quemadas, piel alterada o un empalme evidente, corregir una muestra antes de copiar ajustes a otros clips.
 
 ## Calidad de fuente a entrega
 
@@ -64,6 +70,17 @@ Antes del lote o render completo con una ruta nueva, exportar una muestra exigen
 «Calidad 100%» no se demuestra con el nombre del preset, el tamaño del archivo ni una inspección visual favorable. Para conservación exacta de la señal, comprobar una ruta sin pérdidas con formato de píxel, profundidad, cadencia y color compatibles, y comparar muestras decodificadas equivalentes en tramos sin transformaciones editoriales; el hash del contenedor sólo identifica el archivo. Cortes, gráficos y ajustes deliberados cambian el resultado: documentarlos sin confundirlos con degradación involuntaria. Una codificación con pérdidas puede resultar visualmente fiel, pero no se presenta como idéntica al original. No fijar un bitrate universal ni suponer que cualquier códec/preset es sin pérdidas.
 
 Registrar `quality_review` por archivo de entrega y tipo de fuente: medios realmente usados, metadata comprobada, transformaciones, configuración real, intervalos comparados, método, hallazgos y limitaciones. Mantener `review.source_quality` pendiente o fallido si falta la comparación, hay degradación involuntaria o la capacidad disponible no cumple el requisito. Corregir y validar una muestra antes de repetir el render; no resolver congelamientos bajando calidad silenciosamente. Una alternativa reducida se identifica como propuesta y no satisface por sí sola la exigencia de conservación exacta. Cada nuevo archivo requiere su propia comprobación; no trasladar el estado verificado de una versión anterior.
+
+## Control de entrega
+
+| Qué revisar | Evidencia mínima pertinente |
+|---|---|
+| Historia y continuidad | Reproducir apertura, cierre y enlaces críticos a velocidad normal. Comprobar la respuesta prometida, el empalme de acciones, el avance de imagen donde debe haber movimiento y los bordes de los puentes de voz. |
+| Legibilidad y marca | Ver el tamaño de entrega y una vista reducida. Probar subtítulo largo, ficha, firma y caras/manos en los intervalos reales. Confirmar identidad del lugar, privacidad y contexto de los datos visibles. |
+| Editable | Guardar y reabrir la revisión en el editor. Comprobar clips vinculados, capas, tiempos, encuadre, fuentes y audio. Una lectura del borrador o una captura sirve para revisar lo que muestra. |
+| Archivo exacto | Si se solicitó exportación, contrastar dimensiones, aspecto, fps, duración, color y pistas según el encargo. Reproducir los intervalos críticos, escuchar la mezcla y revisar el [avance de imagen](clipo.md#comprobar-avance-de-imagen-en-la-exportación). Si se afirma revisión completa, haber recorrido el archivo de inicio a fin con imagen y audio. |
+
+Para una salida nueva o un fallo previo, probar un tramo crítico antes del render largo. Con `ffprobe` disponible y acceso local autorizado, un chequeo de metadata puede usar `ffprobe -v error -show_streams -show_format -of json "EXPORT.mp4"`. Completar la metadata con reproducción para comprobar movimiento, lectura, sincronía y mezcla. Conservar en `review` qué se comprobó y cómo. Registrar hallazgos, tiempos y limitaciones en `review.notes`, y las tareas sin acceso en `pending`. Si el plan existente no usa campos opcionales, anotar allí la evidencia sin migrar su estructura.
 
 ## Revisión de Liz
 

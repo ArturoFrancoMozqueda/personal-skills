@@ -50,6 +50,8 @@ Antes de pulir gráficos o música, ordenar un montaje de la historia con bloque
 
 Alternar contexto, acción/detalle y presencia de ustedes cuando el material lo permita. Un bloque debe añadir experiencia, información o relación; no cambiar plano sólo por un contador. Conservar pausas, risas y desacuerdos que expresen personalidad, recortando repeticiones que no aportan. Dar salida a la pregunta central: respuesta, matiz o «no pudimos comprobarlo».
 
+En el primer armado, marcar el plano que orienta, el que demuestra el cambio y la voz o reacción que lo interpreta. Son funciones, pueden convivir en una toma. Si hay dos clips para la misma función, conservar el que mantenga mejor la causa, el gesto y el sonido. Probar el bloque con la selección reducida para comprobar que aún se entiende. Si falta una pieza, buscar cobertura real o hacer explícita la elipsis. Por ejemplo, una fachada ubica un hotel y una ventana muestra una vista; juntas no prueban que esa vista corresponda a cualquier habitación.
+
 Cierre propuesto: experiencia personal → a quién le puede servir → un consejo comprobado. Invitación a comentar sólo si encaja; QR/reservas y redes dependen de destino/cuenta confirmados. La firma o el logo pueden acompañar el final sin sustituir ese cierre.
 
 Cuando el usuario dé una duración posible o máxima, adaptar la historia sin llenar tiempo por obligación. Si pide acortar un bloque, conservar los momentos que lo hacen entendible y sus reacciones útiles; revisar continuidad y tiempos de las pistas afectadas. Una degustación breve en un episodio no fija la duración de futuras degustaciones.

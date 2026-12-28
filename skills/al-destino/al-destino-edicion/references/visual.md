@@ -8,7 +8,6 @@ Dirección vigente: profesional y elegante, con fotografía protagonista, jerarq
 
 ## Preparar el acabado gráfico antes del montaje
 
-
 El acabado se centra en recursos editoriales: likes, ubicación, firma, identificación de lugares/cuentas y señalamiento cuando aporten. Una petición de esos elementos no se resuelve creando ilustraciones de comida u objetos de la escena. Preparar primero la familia funcional necesaria y probarla sobre metraje; usar ilustraciones sólo si una necesidad editorial concreta las justifica.
 
 | Función | Recurso y criterio |
@@ -53,6 +52,8 @@ Un gráfico debe localizar, explicar, atribuir o comparar. Mostrar el mínimo ne
 | `presentacion` | Arturo, Liz, descripción opcional | Primer contexto/conversación; no ocupa la apertura entera. |
 | `cierre` | pregunta o mensaje, cuenta opcional | Cierre de la historia; cuenta/URL sólo confirmada. Reutilizar el logo existente si aporta. |
 
+Al trasladar [la referencia de Vallarta](referencia-video.md#muestra-visual-de-skydive), decidir qué espera ver el espectador en cada momento. En una ficha, comprobar que se leen el importe y su unidad o condición. Si compiten con subtítulos, separar su aparición. En una flecha, ver el primer fotograma donde se entiende qué señala y el último en que sigue apuntándolo. En una presentación, poner el nombre cerca de quien habla sin tapar su cara. Reservar contraste local, una zona libre o el siguiente plano para el gráfico. Resolver los nombres y la firma con los acentos y el logo originales de AL DESTINO.
+
 Los SVG de componentes v01 son muestras con capas identificadas y textos de ejemplo editables en su fuente. Sus PNG son referencias visuales aplanadas, no el acabado vigente que haya que colocar. El paquete editorial animado aporta fuentes configurables de lugares, redes y mapa; personalizarlo con datos reales según `rotulos-mapas.md`. Los QR y las rutas concretas requieren su destino verificado. `redes` de v01 sigue siendo un icono genérico de cámara, distinto del símbolo de plataforma del paquete nuevo.
 
 ## Posición y lectura
@@ -60,6 +61,8 @@ Los SVG de componentes v01 son muestras con capas identificadas y textos de ejem
 Maestro de trabajo propuesto: 1920 × 1080 para el largo. Margen interior inicial 96 px; componente preferente abajo a izquierda, salvo caras, acción o subtítulos. Datos de lectura desde 36 px de la marca; dato protagonista 60–72 px según longitud. Las etiquetas secundarias de los mockups ensayan 28 px: si no se leen en el encuadre real, ampliar o acortar, sin perder datos necesarios. Estos puntos de partida se prueban a escala de teléfono; no son zonas oficiales de todas las plataformas. En vertical, hacer otra composición conforme a los márgenes de trabajo del token, no reducir la horizontal entera.
 
 Duración visible: suficiente para leer a voz natural y volver a mirar la escena. Probar 3–5 s para un rótulo breve y 5–7 s para un precio con condiciones; acortar contenido antes de encoger texto. Entrada/salida son adicionales a la pausa de lectura. Los presets del JSON usan tiempo relativo al comienzo de cada pieza; el plan del episodio fija su tiempo absoluto.
+
+Probar a tamaño final con el subtítulo más largo y la parte más clara y más cargada del intervalo. Mirar dónde cae la vista al cambiar de plano. Si la lectura desplaza un gesto importante, mover el inserto a otro tiempo. Para una firma persistente o un CTA vertical, comprobar además los controles de la plataforma sobre el encuadre, si están disponibles.
 
 ## Movimiento propuesto
 
