@@ -1,0 +1,4 @@
+interface:
+  display_name: "Prospección de Kova por Instagram"
+  short_description: "Califica negocios y prepara contactos para Kova"
+  default_prompt: "Usa $kova-instagram-outreach para preparar un lote sin enviar mensajes: identifica el mejor recorrido de Kova para cada negocio y ofrece ayuda para dejarlo listo."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Portafolio narrativo · Senior Data Engineer"
+  short_description: "Narrativa técnica, diseño creativo y UX profesional"
+  default_prompt: "Usa $senior-data-portfolio para crear o mejorar mi portafolio de Senior Data Engineer con storytelling, rigor técnico y creatividad profesional."

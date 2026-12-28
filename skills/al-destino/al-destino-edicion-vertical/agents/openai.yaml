@@ -1,0 +1,6 @@
+interface:
+  display_name: "AL DESTINO · Vertical"
+  short_description: "Historias verticales con apertura y ritmo propios"
+  default_prompt: "Usa $al-destino-edicion-vertical para sacar de esta carpeta varios videos con historias y arranques distintos."
+policy:
+  allow_implicit_invocation: true

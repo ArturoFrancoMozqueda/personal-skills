@@ -1,0 +1,6 @@
+interface:
+  display_name: "AL DESTINO · Horizontal"
+  short_description: "Vlogs horizontales con historia y continuidad"
+  default_prompt: "Usa $al-destino-edicion-horizontal para montar un vlog con los clips de esta carpeta y enlazar los cambios de lugar."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Kova Web · Diseño de sitios para negocios"
+  short_description: "Diseña y prueba sitios con la identidad de cada negocio"
+  default_prompt: "Usa $kova-web-demos para diseñar el sitio de este negocio y probar cómo un cliente pasa de la portada a su primera decisión."
