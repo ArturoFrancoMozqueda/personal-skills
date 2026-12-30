@@ -1,4 +1,4 @@
 interface:
   display_name: "Kova Web · Diseño de sitios para negocios"
-  short_description: "Diseña y prueba sitios con la identidad de cada negocio"
-  default_prompt: "Usa $kova-web-demos para diseñar el sitio de este negocio y probar cómo un cliente pasa de la portada a su primera decisión."
+  short_description: "Diseña sitios premium e interactivos con identidad propia"
+  default_prompt: "Usa $kova-web-demos para diseñar el sitio de este negocio con la calidad visual de Cobalto y probar su recorrido completo."

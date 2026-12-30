@@ -17,14 +17,14 @@
 
 ## Prueba lo que define la entrega
 
-Adapta las comprobaciones al flujo que se prometió. Usa la navegación y los controles como lo haría el visitante. Corre una prueba de navegador de extremo a extremo en escritorio y en un ancho móvil representativo.
+Adapta las comprobaciones al flujo que se prometió. Usa la navegación y los controles como lo haría el visitante. Corre una prueba de navegador de extremo a extremo en escritorio y en un ancho móvil representativo. Para demos nuevas y rediseños amplios, completa también la [revisión de calidad visual y movimiento](diseno-interacciones.md#revisión-visual-antes-de-entregar) e itera los puntos débiles observados antes de entregar.
 
 | Si el sitio incluye | Comprueba |
 | --- | --- |
 | Catálogo | Acción principal visible, fotos correctas, variantes y precios coincidentes. Si hay filtros o búsqueda, combina dos criterios, verifica conteo y selección, provoca un resultado vacío y vuelve al listado con la acción de recuperación. Si hay compra rápida, prueba una variante disponible y una agotada. |
 | Compra o anticipo | Agrega un producto, continúa explorando y abre el carrito desde una zona desplazada. Cambia cantidad y modalidad de entrega. Comprueba los importes, el código postal condicional cuando aplique y la llegada al botón de envío. Prueba un dato obligatorio omitido y verifica la confirmación. Usa datos ficticios en una simulación y verifica que la interfaz identifique el resultado como prueba. |
 | Personalización | Compara ejemplos, elige una variante y verifica que la selección llegue al resumen. Regresa un paso y retoma lo capturado. Comprueba que una foto válida se previsualice o se indique como adjunta según el flujo y que un archivo rechazado permita corregir el error. |
-| Reservas o cursos | Reglas de fecha, horario o plazos; detalle accesible desde la página y tratamiento de ediciones pasadas. |
+| Reservas o cursos | Reglas de fecha, horario o plazos; detalle accesible desde la página y tratamiento de ediciones pasadas. Si hay una agenda dentro de la web, prueba un día disponible, el cupo insuficiente, el cambio de fecha, el resumen conservado al editar, el folio y su aparición en el panel cuando corresponda. |
 | Cotización y panel | Envía datos ficticios y encuentra el mismo folio y sus campos en el panel. Verifica el estado inicial y una transición relevante. Prueba acceso autorizado y acceso rechazado, incluidos los adjuntos. Intercepta aperturas de WhatsApp para verificar destinatario y borrador. Si hay cierre en la web, recorre el caso exitoso y el de API cerrada o enlace interrumpido. |
 | Móvil y accesibilidad | Sin desbordamiento de página, acción principal alcanzable y controles operables sin depender del puntero. En diálogos, comprueba foco inicial, cierre con Escape y devolución al control de origen. En galerías implementadas como pestañas, prueba el recorrido con flechas y la selección visible. Revisa el movimiento reducido cuando hay animaciones. |
 | Localización | En el idioma prometido, verifica el texto visible, el atributo `lang`, los nombres accesibles y los formatos de moneda, fecha o unidades que afecten la decisión. Si hay una URL o selector de idioma, úsalo en esta prueba. |

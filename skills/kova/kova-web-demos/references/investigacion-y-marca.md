@@ -18,11 +18,15 @@ Busca hechos en el oficio, el producto, la personalización o la forma de atende
 
 Deja en las notas de trabajo una línea con la evidencia, lo que el visitante verá y lo que podrá hacer. Si falta un dato comercial, conserva esa parte por confirmar. Un rasgo puede ser característico del negocio aunque otros comercios también lo ofrezcan.
 
+## Investiga referencias de diseño
+
+Para demos nuevas y rediseños amplios, complementa la investigación del comercio con referentes profesionales de su categoría y sitios de alta calidad visual e interactiva. Observa portadas, fotografía, secuencia y compra o reserva en el navegador. Documenta qué patrones son relevantes para el negocio y qué decisiones visuales o de interacción se derivan. Usa el [nivel aprobado en Cobalto](diseno-interacciones.md#cobalto-cerámica-como-referencia-aprobada) como referencia de acabado.
+
 ## Traduce la identidad al sistema de diseño
 
 Define una dirección visual breve y respaldada por los materiales oficiales del negocio. Identifica la paleta, tipografía o sustituto de aspecto similar, estilo de fotografía, tono, jerarquía y tratamiento de botones. Convierte lo anterior en tokens y componentes. La marca de Kova Web puede identificar quién preparó la propuesta, mientras la interfaz corresponde al comercio.
 
 - Mira el material lado a lado. Una tinta reconocible del empaque puede definir el color de la interfaz. La forma de rotular un menú puede guiar la jerarquía. La foto del local puede determinar una composición más íntima. Anota qué parte de la página se beneficia de cada decisión.
-- Trata las fotos reales como evidencia. Prioriza el logo oficial y los activos del negocio. Usa recortes que conserven materiales, etiquetas y proporciones. Si faltan fotos por presentación, identifica las imágenes de categoría como referencia. Rotula los ejemplos generados y mantén el portafolio de obras reales identificable.
+- Trata las fotos reales como evidencia. Prioriza el logo oficial y los activos del negocio. Revisa su resolución y encuadre para decidir qué imágenes funcionan como protagonistas, cuáles sirven como detalles y qué recursos faltan. Para completar la dirección artística, usa imágenes generadas o bancos de fotografía y video con licencias adecuadas cuando aporten valor. Conserva la procedencia, identifica las imágenes ilustrativas y mantén el portafolio de obras reales reconocible. Usa recortes que conserven materiales, etiquetas y proporciones.
 - Redacta a partir de cómo el negocio nombra lo que vende. Un titular puede usar el origen del producto, el nombre de una modalidad o un detalle de elaboración. Elimina eslóganes intercambiables, adjetivos de venta sin respaldo y rótulos que repitan lo que la foto o el botón ya explican.
 - Integra nombres, precios y contenidos útiles en la web cuando esos datos formen parte del encargo. Usa Canva o PDF como fuente o referencia secundaria. En cursos, muestra temario y condiciones disponibles. Para una muestra en revisión privada, confirma qué fotos, datos y material pueden pasar a la audiencia pública.
